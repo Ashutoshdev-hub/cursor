@@ -3,7 +3,7 @@
 A pixel-perfect, responsive recreation of the [Cursor](https://cursor.com) AI code editor landing page. This project demonstrates modern front-end development techniques, focusing on dark-mode aesthetics, grid layouts, and semantic HTML structure.
 
 ![Project Preview](images/127.0.0.1_3000_index.html.png)
-*(Note: Replace the above path with an actual screenshot of your finished page)*
+
 
 ## 🚀 Features
 
